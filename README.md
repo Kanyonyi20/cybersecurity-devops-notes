@@ -1,6 +1,6 @@
 # cybersecurity-devops-notes
 Study notes and cheat sheets for Linux, Networking, Penetration Testing, and VPS/DevOps.
-Cybersecurity, Linux & DevOps Study Notes 📚
+Cybersecurity, Linux & DevOps Study Notes 
 
 Personal knowledge base and command cheat sheets documented while studying Penetration Testing, Linux Administration, Networking, and VPS/DevOps.
 
